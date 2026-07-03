@@ -1,0 +1,52 @@
+
+[2026-07-04 03:07:07,346]
+[92-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:13:04,331]
+[92-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:13:22,506]
+[92-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:14:13,970]
+[92-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:14:19,228]
+[92-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:14:43,815]
+[98-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:15:20,536]
+[98-th line] 'NoneType' object has no attribute 'get'
+
+
+[2026-07-04 03:31:17,971]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
+
+[2026-07-04 03:32:08,611]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
+
+[2026-07-04 03:32:20,175]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
+
+[2026-07-04 03:33:23,631]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
+
+[2026-07-04 03:34:22,462]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
+
+[2026-07-04 03:35:52,949]
+[90-th line] HTTPSConnectionPool(host='nhnc.ic3dt3a.org', port=443): Max retries exceeded with url: /login (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))
+
