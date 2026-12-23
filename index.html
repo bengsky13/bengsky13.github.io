@@ -54,17 +54,21 @@ title: Bambang Priyanto (Bengsky) — Security researcher & CTF player
   <p class="challenge-intro">Challenges I wrote for CTF competitions.</p>
   <div class="cards">
     {% for challenge in site.data.challenges %}
+    {% if challenge.url %}
     <a class="card challenge-card" href="{{ challenge.url | escape }}">
+    {% else %}
+    <article class="card challenge-card">
+    {% endif %}
       <div class="product">
         {% include kinetic-icon.svg %}
         <h3>{{ challenge.title | escape }}</h3>
-        <svg class="outbound" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        {% if challenge.url %}<svg class="outbound" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>{% endif %}
       </div>
       <div class="cardfoot">
         <span>{{ challenge.event | escape }} {{ challenge.year }}</span>
         <span>{{ challenge.category | escape }}</span>
       </div>
-    </a>
+    {% if challenge.url %}</a>{% else %}</article>{% endif %}
     {% endfor %}
   </div>
 </section>

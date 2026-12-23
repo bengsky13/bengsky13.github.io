@@ -1,5 +1,9 @@
 <svg class="challenge-icon" viewBox="0 0 40 40" aria-hidden="true">
   {% case challenge.icon %}
+  {% when 'rewind' %}
+    <path d="M19 9 4 20l15 11V9Zm16 0L20 20l15 11V9Z"/>
+  {% when 'key' %}
+    <path d="M16 21a10 10 0 1 1 5 5l-3 3h-5v5H5v-6Z"/><circle cx="28" cy="12" r="2.5"/>
   {% when 'chip' %}
     <path d="M9 9h22v22H9zM15 15h10v10H15zM14 4v5m6-5v5m6-5v5M14 31v5m6-5v5m6-5v5M4 14h5m-5 6h5m-5 6h5m22-12h5m-5 6h5m-5 6h5"/>
   {% when 'robot' %}

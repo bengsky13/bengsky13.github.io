@@ -1,3 +1,18 @@
+- title: roblox2shell
+  event: NCW Final
+  year: 2026
+  category: Binary Exploitation
+  icon: chip
+- title: Literally Reverse Engineering
+  event: NCW Quals
+  year: 2026
+  category: Reverse Engineering
+  icon: rewind
+- title: PETIR OBBY
+  event: NCW Quals
+  year: 2026
+  category: Cryptography
+  icon: key
 - title: "Node.js ? no this is python"
   event: BEEFEST Final
   year: 2026
