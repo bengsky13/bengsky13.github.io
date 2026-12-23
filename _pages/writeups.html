@@ -1,0 +1,32 @@
+---
+layout: portfolio
+permalink: /writeups/
+title: CTF writeups
+archive: true
+description: "Browse Bengsky’s Capture the Flag writeups and notes from competitions."
+---
+<div class="archive-hero">
+<div class="wrap shelf">
+  <div>
+    <div class="crumb"><a href="/">Home</a> <span>/</span> Writeups</div>
+    <h1>CTF writeups<span>.</span></h1>
+    <p>My notes and solutions from Capture the Flag competitions.</p>
+  </div>
+  <img src="/portfolio-assets/folder.svg" width="240" height="164" alt="">
+</div>
+</div>
+<div class="wrap library">
+  <div class="tools">
+    <h2 id="count" aria-live="polite">{{ site.posts | size }} writeups</h2>
+    <label class="search" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="search" type="search" placeholder="Search writeups" aria-label="Search writeups">
+    </label>
+  </div>
+  <div class="posts" id="library">
+    {% for post in site.posts %}{% include post-row.html %}{% endfor %}
+  </div>
+  <div id="empty" hidden><p>No writeups match your search.</p><button type="button" id="clear">Clear search</button></div>
+  <div class="archive-links"><a href="/posts/">By year</a><a href="/tags/">Tags</a><a href="/categories/">Categories</a><a href="/feed.xml">RSS feed</a></div>
+</div>
+<script src="/portfolio-assets/reading.js" defer></script>

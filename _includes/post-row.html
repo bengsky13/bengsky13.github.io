@@ -1,0 +1,8 @@
+{% assign item = site.data.writeups[post.url] %}
+{% assign minutes = post.content | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 %}
+<a href="{{ post.url | relative_url }}" data-post data-keywords="{{ post.tags | join: ' ' | escape }}">
+  <div class="file" aria-hidden="true">{{ item.symbol | default: '</>' | escape }}</div>
+  <div><h3>{{ post.title | escape }}</h3>
+  <p>{{ item.summary | default: post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 150 | escape }}</p></div>
+  <small>{{ item.minutes | default: minutes }} min read</small>
+</a>

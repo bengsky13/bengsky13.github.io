@@ -1,0 +1,13 @@
+---
+layout: portfolio
+---
+<div class="wrap document groups">
+<div class="crumb"><a href="/">Home</a><span>/</span><a href="/writeups/">Writeups</a></div>
+<h1>{{ page.title | escape }}<span>.</span></h1>
+{% assign groups = site.categories | sort %}
+{% for group in groups %}
+{% assign label = group[0] %}{% assign entries = group[1] %}
+<h2 id="{{ label | slugify }}">{{ label | escape }}</h2>
+<div class="posts">{% for post in entries %}{% include post-row.html %}{% endfor %}</div>
+{% endfor %}
+</div>

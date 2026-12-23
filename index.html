@@ -1,7 +1,46 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: portfolio
+home: true
+title: Bambang Priyanto (Bengsky) — Security researcher & CTF player
 ---
+<div class="hero"><div class="wrap intro">
+<div class="bio">
+<div class="location"><svg><use href="#pin"/></svg>Bekasi, Indonesia<span></span><time id="clock">WIB</time></div>
+<h1>Bengsky<span>.</span></h1>
+<p class="role">Security researcher <span>&amp;</span> CTF player</p>
+<p class="summary">I’m <strong>Bambang Priyanto</strong>, better known online as Bengsky. I research web security and write about the CTF challenges I solve.</p>
+<div class="actions"><a class="button blue" href="#research">View research</a><a class="button outline" href="https://github.com/bengsky13"><svg><use href="#git"/></svg>GitHub</a></div>
+</div>
+<div class="art"><img width="576" height="480" fetchpriority="high" src="/portfolio-assets/workstation.svg" alt="Pixel art of a black cat napping on a smiling retro computer beside a cup of coffee."></div>
+</div></div>
+<section id="research" class="wrap">
+<div class="heading"><h2><span class="pixel" aria-hidden="true"></span>Security research</h2></div>
+<div class="cards">
+<a class="card" href="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html">
+<div class="product"><img src="/portfolio-assets/chrome.svg" width="40" height="40" alt=""><h3>Google Chrome</h3></div>
+<div class="id">CVE-2026-153239</div>
+<p>Buffer overflow in Chrome’s Device component.</p><div class="cardfoot"><span>Read advisory</span><span>Reporter</span></div></a>
+<a class="card" href="https://github.com/nodejs/undici/security/advisories/GHSA-4w7w-5xrc-9h26">
+<div class="product"><img src="/portfolio-assets/node.svg" width="40" height="40" alt=""><h3>Node.js Undici</h3></div>
+<div class="id">CVE-2026-109829</div>
+<p>Cross-origin redirects could poison the HTTP cache and expose one user’s data to another.</p><div class="cardfoot"><span>Read advisory</span><span>Reporter</span></div></a>
+</div></section>
+<section id="ctf" class="wrap">
+<div class="heading"><h2><span class="pixel" aria-hidden="true"></span>CTF highlights</h2></div>
+<ul class="results">
+<li><div class="result"><strong>1st</strong><div>MUNCH CTF <small>Attack &amp; Defense</small></div><span>SKSD</span></div></li>
+<li><div class="result"><strong>1st</strong><div>IBOH 2026 <small>Attack &amp; Defense</small></div><span>PETIR</span></div></li>
+<li><a href="https://tryhackme.com/industrial-intrusion"><strong>1st</strong><div>TryHackMe Industrial Intrusion <small>Student Division</small></div><span>SNI</span></a></li>
+<li><a href="https://ctftime.org/event/2811/"><strong>2nd</strong><div>SAS CTF 2025</div><span>SKSD</span></a></li>
+<li><a href="https://satsiber-tni.mil.id/hasil-akhir-final-attack-defence-rise-the-ranger-202509281295"><strong>2nd</strong><div>Rise the Ranger 2025</div><span>Bengsky Academy</span></a></li>
+<li><a href="https://www.instagram.com/cyberbreaker_id/"><strong>Top 6</strong><div>Cyber Breaker Season 2</div><span>Gapapa Kalah Yang Penting Kalah</span></a></li>
+<li><a href="https://www.dsta.gov.sg/brainhack"><strong>Top 10</strong><div>CDDC BrainHack 2025</div><span>SNI</span></a></li>
+</ul></section>
+<section id="writeups" class="wrap">
+<div class="heading"><h2><span class="pixel" aria-hidden="true"></span>CTF writeups</h2><a href="/writeups/">All writeups</a></div>
+<div class="posts">
+{% for post in site.posts limit: 3 %}
+  {% include post-row.html %}
+{% endfor %}
+</div>
+</section>

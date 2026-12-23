@@ -1,0 +1,26 @@
+---
+layout: portfolio
+---
+{% assign item = site.data.writeups[page.url] %}
+{% assign minutes = content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 %}
+{% if page.collection == 'posts' %}
+<div id="progress" aria-hidden="true"></div>
+<div class="wrap document">
+  <div class="crumb"><a href="/">Home</a><span>/</span><a href="/writeups/">Writeups</a></div>
+  <h1>{{ page.title | escape }}<span>.</span></h1>
+  <div class="byline"><img alt="" src="/portfolio-assets/bengsky.jpg" width="36" height="36"><a href="/about/">Bambang Priyanto</a><span>·</span>{{ item.minutes | default: minutes }} min read</div>
+  <div class="reading">
+    {% if page.toc != false %}<aside id="toc" hidden><details open><summary>On this page</summary><div id="outline"></div></details></aside>{% endif %}
+    <article class="prose">{{ content }}</article>
+  </div>
+  <div class="more"><a class="button outline" href="/writeups/">All writeups</a><a href="#top">Back to top</a></div>
+</div>
+<script src="/portfolio-assets/reading.js" defer></script>
+{% else %}
+<div class="wrap document">
+  <div class="crumb"><a href="/">Home</a><span>/</span>{{ page.title | escape }}</div>
+  <h1>{{ page.title | escape }}<span>.</span></h1>
+  <article class="prose">{{ content }}</article>
+  <div class="more"><a class="button outline" href="/">Home</a><a href="/writeups/">All writeups</a></div>
+</div>
+{% endif %}
