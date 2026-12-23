@@ -3,7 +3,7 @@ layout: portfolio
 permalink: /gallery/
 title: Gallery
 gallery: true
-description: "Photos from Bambang Priyanto’s CTF finals, award ceremonies and travels across Asia, from Khao Lak to Sa Pa."
+description: "Photos from Bambang Priyanto’s CTF competitions, team celebrations and award ceremonies."
 image: /portfolio-assets/gallery/sas.webp
 ---
 <div class="archive-hero">
@@ -11,17 +11,18 @@ image: /portfolio-assets/gallery/sas.webp
     <div>
       <div class="crumb"><a href="/">Home</a> <span>/</span> Gallery</div>
       <h1>Gallery<span>.</span></h1>
-      <p>My teams, the finals we played, and a few stops along the way.</p>
+      <p>My teammates and me at CTF finals and award ceremonies.</p>
     </div>
     {% include camera.svg %}
   </div>
 </div>
 <div class="wrap photo-album">
   <div class="album-tools">
-    <div class="album-filter" role="group" aria-label="Filter photos" hidden>
-      {% assign groups = "All,CTF,Travel" | split: "," %}
+    <div class="album-filter" role="group" aria-label="Filter photos by year" hidden>
+      {% assign groups = site.data.gallery | map: "year" | uniq | sort | reverse %}
+      <button type="button" aria-pressed="true">All</button>
       {% for filter in groups %}
-      <button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ filter }}</button>
+      <button type="button" aria-pressed="false">{{ filter }}</button>
       {% endfor %}
     </div>
     <span id="photo-count" role="status">{{ site.data.gallery | size }} photos</span>
@@ -29,7 +30,7 @@ image: /portfolio-assets/gallery/sas.webp
   <div class="photo-grid">
     {% for photo in site.data.gallery %}
     <a class="photo{% if photo.wide %} wide{% endif %}" href="/portfolio-assets/gallery/{{ photo.id }}.webp"
-       data-group="{{ photo.category }}" data-source="https://www.instagram.com/p/{{ photo.post }}/"
+       data-group="{{ photo.year }}" data-source="https://www.instagram.com/p/{{ photo.post }}/"
        aria-label="View {{ photo.title | escape }}, {{ photo.year }}">
       <img src="/portfolio-assets/gallery/{{ photo.id }}-thumb.webp" alt="{{ photo.alt | escape }}"
            {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">

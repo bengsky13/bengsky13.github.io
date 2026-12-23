@@ -6,13 +6,6 @@
   post: DSs8c64E188
   wide: true
 
-- id: lakeside
-  title: "Sa Pa at dusk"
-  category: Travel
-  year: 2026
-  alt: "Bambang by the lake at dusk in Sa Pa, Vietnam."
-  post: Detz9l7I1pK
-
 - id: conquest
   title: "Singapore Cyber Conquest"
   category: CTF
@@ -26,13 +19,6 @@
   year: 2026
   alt: "PETIR with the Attack and Defence champion cheque in Kuala Lumpur."
   post: DfuaLdOtO4G
-
-- id: hills
-  title: "Above the valley"
-  category: Travel
-  year: 2026
-  alt: "Looking out over the green mountains of northern Vietnam."
-  post: Detz9l7I1pK
 
 - id: munch
   title: "MUNCH CTF"
@@ -57,20 +43,6 @@
   alt: "Holding the second-place sign in front of the HIDC 2026 backdrop."
   post: DdrMDGhtKi9
 
-- id: boat
-  title: "Out on the water"
-  category: Travel
-  year: 2024
-  alt: "Bambang in a straw hat on a boat between islands."
-  post: C9X2wDpSNQ-
-
-- id: sapa
-  title: "Streets of Sa Pa"
-  category: Travel
-  year: 2026
-  alt: "In front of the yellow Sun Plaza building in Sa Pa."
-  post: Detz9l7I1pK
-
 - id: qiangwang
   title: "Qiangwang Finals"
   category: CTF
@@ -94,13 +66,6 @@
   post: DSs8c64E188
   wide: true
 
-- id: summit
-  title: "Above the clouds"
-  category: Travel
-  year: 2023
-  alt: "Holding a summit sign above the sea and clouds."
-  post: CwdRLLtvuxb
-
 - id: gemastik
   title: "GEMASTIK XIX"
   category: CTF
@@ -114,13 +79,6 @@
   year: 2026
   alt: "Three teammates holding the first-place Capture the Flag prize board."
   post: DdJuaoiN3uq
-
-- id: flag
-  title: "Under the flag"
-  category: Travel
-  year: 2026
-  alt: "Bambang under a Vietnamese flag on the steps of a stone monument."
-  post: Detz9l7I1pK
 
 - id: porsimaptar
   title: "PORSIMAPTAR"
