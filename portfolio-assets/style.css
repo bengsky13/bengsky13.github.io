@@ -84,6 +84,11 @@ footer{padding-block:28px;color:var(--muted);font-size:.9rem;gap:8px 16px;flex-w
  .summary{font-size:1rem;max-width:370px}.role{font-size:1.25rem}.button{padding-inline:17px}
  .card{padding:24px}.results li>*{grid-template-columns:80px 1fr minmax(120px,30%)}.art::before{right:-8%}
 }
+@media(min-width:761px) and (max-width:920px){
+ nav{gap:16px;font-size:.875rem}
+ .bar .utilities .small{width:42px;padding:0}
+ .bar .utilities .small span{display:none}
+}
 @media(max-width:760px){
  :root{scroll-padding-top:66px}.wrap{width:88%}
  .bar{height:66px;gap:14px}.brand{font-size:1.375rem;gap:7px}.brand img{width:26px;height:26px}

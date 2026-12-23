@@ -11,6 +11,10 @@
   {% assign kind = 'BlogPosting' %}
   {% assign card = page.image | default: details.image | default: '/portfolio-assets/share-writeups.png' %}
   {% assign card_alt = page.title | append: ' by Bengsky' %}
+{% elsif page.gallery %}
+  {% assign kind = 'ImageGallery' %}
+  {% assign card = page.image %}
+  {% assign card_alt = site.data.gallery.first.alt %}
 {% elsif page.archive %}
   {% assign kind = 'CollectionPage' %}
   {% assign card = '/portfolio-assets/share-writeups.png' %}

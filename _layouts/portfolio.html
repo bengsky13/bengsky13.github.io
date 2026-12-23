@@ -21,6 +21,10 @@ try {
 <link rel="alternate" type="application/atom+xml" title="Bengsky writeups" href="/feed.xml">
 {% unless page.home %}<link rel="stylesheet" href="/portfolio-assets/reading.css">{% endunless %}
 <link rel="stylesheet" href="/portfolio-assets/theme.css">
+{% if page.gallery %}
+<link rel="stylesheet" href="/portfolio-assets/gallery.css">
+<script src="/portfolio-assets/gallery.js" defer></script>
+{% endif %}
 </head>
 <body id="top"{% if page.home %} class="home"{% endif %}>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -40,6 +44,7 @@ try {
 <a href="/#research">Research</a>
 <a href="/#ctf">CTF</a>
 <a href="/writeups/"{% if page.collection == "posts" or page.archive %} aria-current="page"{% endif %}>Writeups</a>
+<a href="/gallery/"{% if page.gallery %} aria-current="page"{% endif %}>Gallery</a>
 </nav>
 <div class="utilities">
 <button id="theme" hidden type="button" aria-label="Switch to light theme">
