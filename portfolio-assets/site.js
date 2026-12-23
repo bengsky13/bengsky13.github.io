@@ -37,7 +37,7 @@ document.addEventListener('click',e=>{if(!toggle.contains(e.target)) setMenu(fal
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && menu.classList.contains('open')){setMenu(false);toggle.focus();}});
 if (document.body.classList.contains('home')) {
   const links = [...menu.querySelectorAll('a')];
-  const sections = ['#top','#research','#ctf','#challenges','#writeups'].map(select);
+  const sections = ['#top','#research','#ctf','#challenges','#writeups','#galery'].map(select);
   function highlight(){
     const bottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 3;
     let active = 0;

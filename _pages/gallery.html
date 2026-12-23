@@ -1,59 +1,16 @@
 ---
-layout: portfolio
 permalink: /gallery/
-title: Gallery
-gallery: true
-description: "Photos from Bambang Priyanto’s CTF competitions, team celebrations and award ceremonies."
-image: /portfolio-assets/gallery/sas.webp
+layout: null
+sitemap: false
 ---
-<div class="archive-hero">
-  <div class="wrap shelf gallery-intro">
-    <div>
-      <div class="crumb"><a href="/">Home</a> <span>/</span> Gallery</div>
-      <h1>Gallery<span>.</span></h1>
-      <p>My teammates and me at CTF finals and award ceremonies.</p>
-    </div>
-    {% include camera.svg %}
-  </div>
-</div>
-<div class="wrap photo-album">
-  <div class="album-tools">
-    <div class="album-filter" role="group" aria-label="Filter photos by year" hidden>
-      {% assign groups = site.data.gallery | map: "year" | uniq | sort | reverse %}
-      <button type="button" aria-pressed="true">All</button>
-      {% for filter in groups %}
-      <button type="button" aria-pressed="false">{{ filter }}</button>
-      {% endfor %}
-    </div>
-    <span id="photo-count" role="status">{{ site.data.gallery | size }} photos</span>
-  </div>
-  <div class="photo-grid">
-    {% for photo in site.data.gallery %}
-    <a class="photo{% if photo.wide %} wide{% endif %}" href="/portfolio-assets/gallery/{{ photo.id }}.webp"
-       data-group="{{ photo.year }}" data-source="https://www.instagram.com/p/{{ photo.post }}/"
-       aria-label="View {{ photo.title | escape }}, {{ photo.year }}">
-      <img src="/portfolio-assets/gallery/{{ photo.id }}-thumb.webp" alt="{{ photo.alt | escape }}"
-           {% if forloop.index > 3 %}loading="lazy"{% endif %} decoding="async">
-      <span class="photo-info"><strong>{{ photo.title | escape }}</strong><small>{{ photo.year }}</small></span>
-      <svg class="expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7m-3 9H4v-6m0 6 7-7"/></svg>
-    </a>
-    {% endfor %}
-  </div>
-</div>
-
-<dialog id="viewer" aria-labelledby="photo-name">
-  <div class="viewer-bar">
-    <span id="photo-index"></span>
-    <button type="button" aria-label="Close photo" id="close-photo" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
-  </div>
-  <div class="viewer-stage">
-    <button type="button" aria-label="Previous photo" id="prev-photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-    <img id="full-photo" alt="">
-    <button type="button" aria-label="Next photo" id="next-photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-  </div>
-  <div class="viewer-caption" aria-live="polite">
-    <strong id="photo-name"></strong>
-    <a id="photo-source" target="_blank" rel="noopener noreferrer">Instagram <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-  </div>
-  <div class="filmstrip" role="group" aria-label="Choose a photo"></div>
-</dialog>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery &middot; Bengsky</title>
+  <link rel="canonical" href="{{ '/' | absolute_url }}#galery">
+  <meta http-equiv="refresh" content="0; url=/#galery">
+</head>
+<body><a href="/#galery">View the gallery on the homepage</a></body>
+</html>

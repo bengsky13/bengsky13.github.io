@@ -1,14 +1,8 @@
-.gallery-intro{position:relative;padding-block:clamp(32px,3.8vw,58px);isolation:isolate}
-.gallery-intro::before{
-  content:"";position:absolute;inset:0 -4% 0 auto;width:50%;z-index:-1;opacity:.35;
-  background:radial-gradient(var(--accent) 1px, transparent 1.35px) center/16px 16px;
-  mask-image:radial-gradient(ellipse at center,#000 10%,transparent 72%);
-}
-.gallery-intro h1{margin-block:12px}
-.pixel-camera{width:24%;height:auto;margin-right:8%;stroke:none;overflow:visible}
+.heading.gallery-intro{margin-bottom:0}
+.pixel-camera{width:clamp(84px,11vw,132px);height:auto;stroke:none;overflow:visible}
 .album-tools,.viewer-bar,.viewer-caption{display:flex;align-items:center;justify-content:space-between}
-.photo-album{padding-bottom:clamp(48px,7vw,100px);container-type:inline-size}
-.album-tools{padding:28px 0 24px;gap:12px}
+.photo-album{container-type:inline-size}
+.album-tools{padding:16px 0 24px;gap:12px}
 .album-filter{display:flex;background:var(--surface,#edf1fb);border:1px solid var(--rule);padding:4px;border-radius:12px;position:relative;isolation:isolate}
 .album-filter button{font-size:.91rem;font-weight:600;border-radius:8px;padding:7px 20px;color:var(--muted);transition:color .2s}
 .album-filter button:hover{color:var(--ink)}
@@ -65,10 +59,6 @@ html:has(#viewer[open]){overflow:hidden}
 #viewer .filmstrip button:is([aria-current],:hover,:focus-visible){opacity:1}
 #viewer .filmstrip button[aria-current]{box-shadow:0 0 0 2px #0b1020,0 0 0 4px #95b6ff;transform:translateY(-2px)}
 @media(max-width:760px){
-  .gallery-intro{display:block;padding-block:30px}
-  .gallery-intro h1{font-size:clamp(2.8rem,11vw,4.5rem);margin:14px 0}
-  .gallery-intro p{font-size:1rem;max-width:32em}
-  .pixel-camera{position:absolute;top:22px;right:0;width:min(30%,125px);margin:0}
   .album-tools{padding:20px 0;gap:6px}
   .album-filter button{padding:7px clamp(9px,3.4vw,18px);font-size:.84rem}
   #photo-count{font-size:.74rem}
