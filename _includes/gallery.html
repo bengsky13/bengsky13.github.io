@@ -12,6 +12,31 @@
       {% endfor %}
     </div>
     <span id="photo-count" role="status">{{ site.data.gallery | size }} photos</span>
+    <div class="gallery-mode" role="group" aria-label="Gallery layout" hidden>
+      <button type="button" data-view="orbit" aria-pressed="false" aria-label="Orbit view" title="Orbit view">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-35 12 12)"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M5 7a9 9 0 0 1 14 10M5 7a9 9 0 0 0 14 10"/></svg>
+        <span>Orbit</span>
+      </button>
+      <button type="button" data-view="grid" aria-pressed="true" aria-label="Grid view" title="Grid view">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg>
+        <span>Grid</span>
+      </button>
+    </div>
+  </div>
+  <div class="orbit" hidden role="region" aria-label="CTF photos" aria-roledescription="carousel">
+    <div class="orbit-stage">
+      <canvas aria-hidden="true"></canvas>
+      <div class="orbit-track"></div>
+    </div>
+    <div class="orbit-controls">
+      <button type="button" class="orbit-play" aria-label="Pause slideshow">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14m8-14v14"/><path class="play" d="m7 4 12 8-12 8z"/></svg>
+      </button>
+      <button type="button" class="orbit-prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+      <div class="orbit-dots" role="group" aria-label="Choose a slide"></div>
+      <button type="button" class="orbit-next" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
+      <span class="orbit-counter" aria-live="off"></span>
+    </div>
   </div>
   <div class="photo-grid">
     {% for photo in site.data.gallery %}
