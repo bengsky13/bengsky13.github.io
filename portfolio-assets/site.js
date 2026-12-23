@@ -3,7 +3,7 @@ const themeButton = select('#theme');
 function applyTheme(theme) {
   const dark = theme === 'dark';
   document.documentElement.dataset.theme = theme;
-  select('meta[name="theme-color"]').content = dark ? '#0b1020' : '#fbfcff';
+  select('meta[name="theme-color"]').content = dark ? '#07090d' : '#fbfcff';
   const label = dark ? 'Switch to light theme' : 'Switch to dark theme';
   themeButton.setAttribute('aria-label',label);
   themeButton.title = label;

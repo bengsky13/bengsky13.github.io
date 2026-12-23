@@ -3,7 +3,7 @@
 {% capture full_title %}{{ headline }}{% unless page.home %} · {{ site.title }}{% endunless %}{% endcapture %}
 {% assign summary = page.description | default: details.description | default: details.summary | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 165 %}
 {% assign card = '/portfolio-assets/share-home.png' %}
-{% assign card_alt = 'Bengsky, security researcher and CTF player, with a pixel art computer and sleeping cat.' %}
+{% assign card_alt = 'Bengsky, security researcher and CTF player, beside a chrome trefoil knot.' %}
 {% assign kind = 'WebPage' %}
 {% if page.home or page.url == '/about/' %}
   {% assign kind = 'ProfilePage' %}
@@ -14,7 +14,7 @@
 {% elsif page.archive %}
   {% assign kind = 'CollectionPage' %}
   {% assign card = '/portfolio-assets/share-writeups.png' %}
-  {% assign card_alt = 'CTF writeups by Bengsky with a pixel art folder.' %}
+  {% assign card_alt = 'CTF writeups by Bengsky with a stack of translucent panels.' %}
 {% endif %}
 {% assign picture = card | absolute_url %}
 <title>{{ full_title | escape }}</title>

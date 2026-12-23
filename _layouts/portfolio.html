@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#07090d">
 <script>
 try {
   if (localStorage.getItem('bengsky-theme') === 'light') {
@@ -14,10 +14,10 @@ try {
 } catch {}
 </script>
 {% include metadata.html %}
-<link rel="icon" href="/portfolio-assets/mark.svg">
+<link rel="icon" href="/portfolio-assets/monogram.svg">
 <link rel="preload" href="/portfolio-assets/grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/portfolio-assets/style.css">
-<script src="/portfolio-assets/site.js?v=2" defer></script>
+<script src="/portfolio-assets/site.js?v=3" defer></script>
 <link rel="alternate" type="application/atom+xml" title="Bengsky writeups" href="/feed.xml">
 {% unless page.home %}<link rel="stylesheet" href="/portfolio-assets/reading.css">{% endunless %}
 <link rel="stylesheet" href="/portfolio-assets/theme.css">
@@ -26,7 +26,10 @@ try {
 <link rel="stylesheet" href="/portfolio-assets/orbit.css?v=1">
 <script src="/portfolio-assets/orbit.js?v=1" defer></script>
 <script src="/portfolio-assets/gallery.js?v=3" defer></script>
+<script src="/portfolio-assets/sculpture.js" defer></script>
 {% endif %}
+<link rel="stylesheet" href="/portfolio-assets/kinetic.css" media="screen">
+<script src="/portfolio-assets/kinetic.js" defer></script>
 </head>
 <body id="top"{% if page.home %} class="home"{% endif %}>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -40,7 +43,7 @@ try {
 </svg>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="/"><img alt="" width="32" height="32" src="/portfolio-assets/mark.svg">bengsky</a>
+<a class="brand" href="/"><img alt="" width="36" height="36" src="/portfolio-assets/monogram.svg">bengsky</a>
 <nav id="nav" aria-label="Main">
 <a href="/"{% if page.home %} aria-current="page"{% endif %}>Home</a>
 <a href="/#research">Research</a>
