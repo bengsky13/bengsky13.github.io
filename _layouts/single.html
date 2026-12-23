@@ -11,7 +11,18 @@ layout: portfolio
   <div class="byline"><img alt="" src="/portfolio-assets/bengsky.jpg" width="36" height="36"><a href="/about/">Bambang Priyanto</a><span>·</span>{{ item.minutes | default: minutes }} min read</div>
   <div class="reading">
     {% if page.toc != false %}<aside id="toc" hidden><details open><summary>On this page</summary><div id="outline"></div></details></aside>{% endif %}
-    <article class="prose">{{ content }}</article>
+    <article class="prose">
+      {% comment %}Keep a single page title when the source article starts its outline at H1. Preserve heading IDs and incoming links.{% endcomment %}
+      {% if content contains '<h1 ' or content contains '<h1>' %}
+        {{ content | replace: '<h5', '<h6' | replace: '</h5>', '</h6>'
+                   | replace: '<h4', '<h5' | replace: '</h4>', '</h5>'
+                   | replace: '<h3', '<h4' | replace: '</h3>', '</h4>'
+                   | replace: '<h2', '<h3' | replace: '</h2>', '</h3>'
+                   | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
+      {% else %}
+        {{ content }}
+      {% endif %}
+    </article>
   </div>
   <div class="more"><a class="button outline" href="/writeups/">All writeups</a><a href="#top">Back to top</a></div>
 </div>

@@ -1,8 +1,12 @@
 "/blog/C2C/":
+  description: "Bengsky’s C2C CTF writeups, covering Clicker, Corp-Mail and other challenges, with notes on the approach and results for each challenge."
+  image: /portfolio-assets/share-c2c.png
   summary: "My solutions to Clicker, Corp-Mail and other C2C challenges."
   minutes: 51
   symbol: "</>"
 "/blog/ITSECCTF/":
+  description: "Bambang Priyanto’s writeup for ITSEC CTF 2025, including qualification notes and solutions for Not So Planned and Image Vault."
+  image: /portfolio-assets/share-itsec.png
   summary: "Notes from the qualifiers, including Not So Planned and Image Vault."
   minutes: 34
   symbol: "{ }"

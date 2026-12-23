@@ -1,4 +1,27 @@
 const select = s => document.querySelector(s);
+const themeButton = select('#theme');
+function applyTheme(theme) {
+  const dark = theme === 'dark';
+  document.documentElement.dataset.theme = theme;
+  select('meta[name="theme-color"]').content = dark ? '#0b1020' : '#fbfcff';
+  const label = dark ? 'Switch to light theme' : 'Switch to dark theme';
+  themeButton.setAttribute('aria-label',label);
+  themeButton.title = label;
+}
+applyTheme(document.documentElement.dataset.theme);
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  try { localStorage.setItem('bengsky-theme',next); } catch {}
+});
+window.addEventListener('storage',event => {
+  if (event.key === 'bengsky-theme' || event.key === null)
+    applyTheme(event.newValue === 'light' ? 'light' : 'dark');
+});
+window.addEventListener('pageshow', () => {
+  try { applyTheme(localStorage.getItem('bengsky-theme') === 'light' ? 'light' : 'dark'); } catch {}
+});
 const clock = new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit'});
 function updateClock(){ select('#clock').textContent = clock.format(new Date())+' WIB'; }
 if(select('#clock')) { updateClock(); setInterval(updateClock,10000); }

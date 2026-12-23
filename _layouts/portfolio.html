@@ -1,19 +1,26 @@
 {% assign details = site.data.writeups[page.url] -%}
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.title | escape }}{% unless page.home %} · Bengsky{% endunless %}</title>
-<meta name="description" content="{{ page.description | default: details.summary | default: site.description | escape }}">
-<meta name="theme-color" content="#fbfcff">
+<meta name="theme-color" content="#0b1020">
+<script>
+try {
+  if (localStorage.getItem('bengsky-theme') === 'light') {
+    document.documentElement.dataset.theme = 'light';
+    document.querySelector('meta[name="theme-color"]').content = '#fbfcff';
+  }
+} catch {}
+</script>
+{% include metadata.html %}
 <link rel="icon" href="/portfolio-assets/mark.svg">
 <link rel="preload" href="/portfolio-assets/grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/portfolio-assets/style.css">
 <script src="/portfolio-assets/site.js" defer></script>
-<link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="alternate" type="application/atom+xml" title="Bengsky writeups" href="/feed.xml">
 {% unless page.home %}<link rel="stylesheet" href="/portfolio-assets/reading.css">{% endunless %}
+<link rel="stylesheet" href="/portfolio-assets/theme.css">
 </head>
 <body id="top"{% if page.home %} class="home"{% endif %}>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -34,7 +41,13 @@
 <a href="/#ctf">CTF</a>
 <a href="/writeups/"{% if page.collection == "posts" or page.archive %} aria-current="page"{% endif %}>Writeups</a>
 </nav>
-<a class="button small" href="#contact"><svg><use href="#mail"/></svg>Get in touch</a>
+<div class="utilities">
+<button id="theme" hidden type="button" aria-label="Switch to light theme">
+  <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg>
+</button>
+<a class="button small" href="#contact" aria-label="Get in touch"><svg><use href="#mail"/></svg><span>Get in touch</span></a>
+</div>
 <button type="button" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
 </div></header>
 <main id="main">
