@@ -1,0 +1,24 @@
+<svg class="challenge-icon" viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges">
+  {% case challenge.icon %}
+  {% when 'chip' %}
+    <path fill="#daa251" d="M9 2h3v28H9zm6 0h3v28h-3zm6 0h3v28h-3zM2 9h28v3H2zm0 6h28v3H2zm0 6h28v3H2z"/>
+    <path fill="#485b95" d="M6 6h21v21H6z"/><path fill="#9db9ff" d="M6 6h20v19H6z"/>
+    <path fill="#20365e" d="M9 9h14v14H9z"/><path fill="#77ecce" d="M12 12h8v8h-8z"/>
+    <path fill="#edfffe" d="M12 12h8v2h-6v4h-2z"/>
+  {% when 'robot' %}
+    <path fill="#7362c7" d="M15 6h3v6h-3zM1 15h30v8H1zM5 12h22v15H5z"/>
+    <path fill="#b7aaff" d="M5 12h22v12H5zM8 9h16v17H8z"/>
+    <path fill="#302661" d="M8 14h16v8H8z"/><path fill="#ffb164" d="M14 2h5v5h-5z"/>
+    <path fill="#8af7f3" d="M11 16h3v4h-3zm8 0h3v4h-3z"/>
+  {% when 'hearts' %}
+    <path fill="#f16a85" d="M2 8h3V5h6v3h3V5h6v3h3v8h-3v3h-3v3h-3v3h-3v-3H8v-3H5v-3H2z"/>
+    <path fill="#ffb4c5" d="M5 8h6v3H8v3H5z"/>
+    <path fill="#ffc66d" d="M14 17h3v-3h4v3h3v-3h4v3h3v5h-3v3h-3v3h-5v-3h-3v-3h-3z"/>
+    <path fill="#fff3ce" d="M17 17h3v3h-3z"/>
+  {% when 'cup' %}
+    <path fill="#889fdd" d="M8 1h2v4H8zm2 4h2v4h-2zm6-4h2v4h-2zm2 4h2v4h-2zM2 26h28v2H2zM5 28h22v2H5z"/>
+    <path fill="#55b3be" fill-rule="evenodd" d="M5 11h24v2h2v6h-2v2h-6v2h-3v2H8v-2H5zm18 3v4h5v-4z"/>
+    <path fill="#92ede1" d="M5 11h16v10h-2v2H8v-2H5z"/>
+    <path fill="#704431" d="M7 12h14v3H7z"/><path fill="#fff5e3" d="M8 16h3v5H8z"/>
+  {% endcase %}
+</svg>

@@ -1,0 +1,24 @@
+- title: "Node.js ? no this is python"
+  event: BEEFEST Final
+  year: 2026
+  category: Binary Exploitation
+  icon: chip
+  url: https://github.com/bengsky13/ctf-chall/tree/main/challenges/this-is-python
+- title: Bot Rusak
+  event: BEECTF Quals
+  year: 2026
+  category: Web Exploitation
+  icon: robot
+  url: https://github.com/bengsky13/ctf-chall/tree/main/challenges/bot-rusak
+- title: Best Friends
+  event: TECHFEST Final
+  year: 2026
+  category: Web Exploitation
+  icon: hearts
+  url: https://github.com/bengsky13/ctf-chall/tree/main/challenges/best-friend
+- title: JawaWawaKawa
+  event: SNI CTF
+  year: 2024
+  category: Web
+  icon: cup
+  url: https://github.com/serikatnewbie/sni-ctf-2024/tree/main/Web/JawaWawaKawa

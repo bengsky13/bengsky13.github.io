@@ -38,6 +38,28 @@ title: Bambang Priyanto (Bengsky) — Security researcher & CTF player
 <li><a href="https://www.instagram.com/cyberbreaker_id/"><strong>Top 6</strong><div>Cyber Breaker Season 2</div><span>Gapapa Kalah Yang Penting Kalah</span></a></li>
 <li><a href="https://www.dsta.gov.sg/brainhack"><strong>Top 10</strong><div>CDDC BrainHack 2025</div><span>SNI</span></a></li>
 </ul></section>
+<section id="challenges" class="wrap" aria-labelledby="challenge-heading">
+  <div class="heading">
+    <h2 id="challenge-heading"><span class="pixel" aria-hidden="true"></span>CTF challenges</h2>
+    <a href="https://github.com/bengsky13/ctf-chall">GitHub archive</a>
+  </div>
+  <p class="challenge-intro">Challenges I wrote for CTF competitions.</p>
+  <div class="cards">
+    {% for challenge in site.data.challenges %}
+    <a class="card challenge-card" href="{{ challenge.url | escape }}">
+      <div class="product">
+        {% include challenge-icon.svg %}
+        <h3>{{ challenge.title | escape }}</h3>
+        <svg class="outbound" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </div>
+      <div class="cardfoot">
+        <span>{{ challenge.event | escape }} {{ challenge.year }}</span>
+        <span>{{ challenge.category | escape }}</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
 <section id="writeups" class="wrap">
 <div class="heading"><h2><span class="pixel" aria-hidden="true"></span>CTF writeups</h2><a href="/writeups/">All writeups</a></div>
 <div class="posts">
